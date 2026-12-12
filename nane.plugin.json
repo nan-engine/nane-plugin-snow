@@ -1,0 +1,12 @@
+{
+  "id": "snow",
+  "version": "1.0.0",
+  "engine": ">=0.1.8 <0.2.0",
+  "dependencies": [
+    {
+      "id": "weather",
+      "url": "https://github.com/nan-engine/nane-plugin-weather",
+      "version": "1.0.0"
+    }
+  ]
+}
